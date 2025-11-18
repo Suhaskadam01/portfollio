@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio - Home</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1 id="owner-name">Your Name</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">full-stack developer</p>
+        <h2 id="intro-heading">Hello — I'm <span id="intro-name">Your Name</span></h2>
+        <p id="intro-text">I craft immersive product experiences that blend delightful UI with resilient backend systems. Focused on clarity, performance, and delivering measurable outcomes.</p>
+        <div class="hero-cta">
+          <a id="view-resume" class="btn btn-primary" href="#" target="_blank">Download Resume</a>
+          <a class="btn btn-ghost" href="projects.html">View Projects</a>
+        </div>
+        <div class="hero-tags">
+          <span class="pill">React</span>
+          <span class="pill">Node.js</span>
+          <span class="pill">TypeScript</span>
+          <span class="pill">System Design</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <p class="eyebrow">now booking</p>
+          <h3>Open to remote & hybrid roles</h3>
+          <p>Available from Q1 2026</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-grid">
+      <div class="stat-card">
+        <span>4+</span>
+        <small>Years designing and shipping digital products</small>
+      </div>
+      <div class="stat-card">
+        <span>18</span>
+        <small>Projects delivered across SaaS, fintech, and health tech</small>
+      </div>
+      <div class="stat-card">
+        <span>120%</span>
+        <small>Average uplift in product KPIs after launch</small>
+      </div>
+    </section>
+
+    <section class="contact-card">
+      <p class="section-heading">get in touch</p>
+      <h3>Let's build something memorable</h3>
+      <p>Tell me about your next initiative—whether it's a rapid prototype or a platform overhaul, I'll respond within two business days.</p>
+      <form id="contact-form">
+        <input name="name" placeholder="Your name" required />
+        <input name="email" type="email" placeholder="Your email" required />
+        <input name="subject" placeholder="Subject" />
+        <textarea name="message" placeholder="Your message" required></textarea>
+        <button type="submit">Send Message</button>
+        <p id="contact-status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Made with ❤️ • Portfolio</p>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

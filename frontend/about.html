@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio - Resume</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Resume</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="about-card">
+      <p class="section-heading">story</p>
+      <h2>About Me</h2>
+      <p id="about-text">Write your short bio here. Education, skills, and contact summary.</p>
+
+      <h3>Resume</h3>
+      <p>Track every download and keep your portfolio analytics transparent.</p>
+      <a id="resume-download" class="btn btn-primary" href="#" target="_blank">Download Resume</a>
+      <p id="resume-count"></p>
+    </section>
+
+    <section class="auth">
+      <p class="section-heading">dashboard access</p>
+      <h3>Site Admin (for demo)</h3>
+      <p>Create an account and login to manage projects (this is optional).</p>
+
+      <div class="auth-forms">
+        <form id="register-form">
+          <h4>Register</h4>
+          <input name="name" placeholder="Your name" required /><br>
+          <input name="email" type="email" placeholder="Email" required /><br>
+          <input name="password" type="password" placeholder="Password" required /><br><br>
+          <button>Register</button>
+          <p id="reg-status"></p>
+        </form>
+
+        <form id="login-form">
+          <h4>Login</h4>
+          <input name="email" type="email" placeholder="Email" required /><br>
+          <input name="password" type="password" placeholder="Password" required /><br><br>
+          <button>Login</button>
+          <p id="login-status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Made with ❤️ • Portfolio</p>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
