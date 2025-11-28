@@ -122,3 +122,38 @@ if(loginForm){
     }
   });
 }
+
+function initThemeToggle(){
+  const themeToggle = document.getElementById('theme-toggle');
+  if(!themeToggle) return;
+  const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  const savedTheme = localStorage.getItem('theme');
+  const initialTheme = savedTheme || (prefersDark ? 'dark' : 'light');
+  const setTheme = (theme) => {
+    document.body.dataset.theme = theme;
+    localStorage.setItem('theme', theme);
+    themeToggle.textContent = theme === 'dark' ? '🌙 Dark' : '☀️ Light';
+    themeToggle.setAttribute('aria-label', `Activate ${theme === 'dark' ? 'light' : 'dark'} mode`);
+  };
+  setTheme(initialTheme);
+  themeToggle.addEventListener('click', ()=>{
+    const nextTheme = document.body.dataset.theme === 'light' ? 'dark' : 'light';
+    setTheme(nextTheme);
+  });
+}
+initThemeToggle();
+
+function initReveal(){
+  const targets = $$('.reveal');
+  if(!targets.length) return;
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  targets.forEach(el => observer.observe(el));
+}
+initReveal();

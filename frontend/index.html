@@ -3,26 +3,29 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Portfolio - Home</title>
+<title>SUHAS'S PORTFOLIO</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body data-theme="light">
   <header>
     <div class="container">
-      <h1 id="owner-name">Your Name</h1>
+      <h1 id="owner-name">Suhas Kadam</h1>
       <nav>
         <a href="index.html">Home</a>
+        <a href="#skills">Skills</a>
         <a href="projects.html">Projects</a>
         <a href="about.html">Resume</a>
+        <a href="#contact">Contact</a>
       </nav>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Activate dark mode">☀️ Theme</button>
     </div>
   </header>
 
   <main class="container">
-    <section class="hero">
+    <section class="hero reveal">
       <div class="hero-copy">
         <p class="eyebrow">full-stack developer</p>
-        <h2 id="intro-heading">Hello — I'm <span id="intro-name">Your Name</span></h2>
+        <h2 id="intro-heading">Hello — I'm <span id="intro-name">Suhas Kadam</span></h2>
         <p id="intro-text">I craft immersive product experiences that blend delightful UI with resilient backend systems. Focused on clarity, performance, and delivering measurable outcomes.</p>
         <div class="hero-cta">
           <a id="view-resume" class="btn btn-primary" href="#" target="_blank">Download Resume</a>
@@ -33,18 +36,20 @@
           <span class="pill">Node.js</span>
           <span class="pill">TypeScript</span>
           <span class="pill">System Design</span>
+          
+          <span class="pill">Motion Design</span>
         </div>
       </div>
       <div class="hero-visual">
         <div class="hero-card">
           <p class="eyebrow">now booking</p>
-          <h3>Open to remote & hybrid roles</h3>
-          <p>Available from Q1 2026</p>
+          <h3>Remote & hybrid roles</h3>
+          <p>Drop a line — responses within 48 hrs.</p>
         </div>
       </div>
     </section>
 
-    <section class="stats-grid">
+    <section class="stats-grid reveal" aria-label="Key stats">
       <div class="stat-card">
         <span>4+</span>
         <small>Years designing and shipping digital products</small>
@@ -59,7 +64,30 @@
       </div>
     </section>
 
-    <section class="contact-card">
+    <section id="skills" class="skills-section reveal">
+      <p class="section-heading">skills</p>
+      <h3 class="gradient-text">Tooling that keeps projects shippable</h3>
+      <div class="skills-grid">
+        <article class="skill-card hover-lift">
+          <h4>Frontend Systems</h4>
+          <p>React, Next.js, Tailwind, Framer Motion.</p>
+        </article>
+        <article class="skill-card hover-lift">
+          <h4>Backend & DevOps</h4>
+          <p>Node.js, Express, GraphQL, MongoDB, Docker.</p>
+        </article>
+        <article class="skill-card hover-lift">
+          <h4>Product Craft</h4>
+          <p>Design systems, UX research, KPI reporting.</p>
+        </article>
+        <article class="skill-card hover-lift">
+          <h4>Collaboration</h4>
+          <p>Agile ceremonies, roadmap planning, stakeholder demos.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-card reveal">
       <p class="section-heading">get in touch</p>
       <h3>Let's build something memorable</h3>
       <p>Tell me about your next initiative—whether it's a rapid prototype or a platform overhaul, I'll respond within two business days.</p>
@@ -76,7 +104,12 @@
 
   <footer>
     <div class="container">
-      <p>Made with ❤️ • Portfolio</p>
+      <p>Made with ❤️ •  Suhas's Portfolio</p>
+      <div class="footer-links">
+        <a href="projects.html">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
     </div>
   </footer>
 

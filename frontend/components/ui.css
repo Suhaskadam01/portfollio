@@ -1,0 +1,37 @@
+@layer components {
+  .glass-card {
+    position: relative;
+    border-radius: 26px;
+    padding: 28px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 25px 60px rgba(15, 23, 42, 0.15);
+    backdrop-filter: blur(24px);
+  }
+
+  [data-theme="dark"] .glass-card {
+    background: rgba(15, 23, 42, 0.4);
+    border-color: rgba(148, 163, 184, 0.2);
+    box-shadow: 0 25px 60px rgba(2, 6, 23, 0.55);
+  }
+
+  .hover-lift {
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+  }
+
+  .hover-lift:hover {
+    transform: translateY(-6px) scale(1.01);
+    box-shadow: 0 30px 60px rgba(15, 23, 42, 0.2);
+  }
+
+  .soft-shadow {
+    box-shadow: 0 20px 45px rgba(15, 23, 42, 0.15);
+  }
+
+  .gradient-text {
+    background: linear-gradient(120deg, #7f5dff, #27c9ff);
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+}
+
